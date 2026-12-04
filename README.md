@@ -3,6 +3,7 @@
 
 **Currently Working on:**
 - CheatBreaker3
+- [Inviz3Dmals (Full N3DS Port)](https://github.com/WarriorCrystal/Inviz3Dmals)
 
 **Things I've made (that are public):**
 - [WarriorHub (Roblox ScriptHub)](https://github.com/WarriorCrystal/WarriorHub/)
