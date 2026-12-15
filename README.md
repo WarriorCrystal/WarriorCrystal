@@ -3,7 +3,7 @@
 
 **Currently Working on:**
 - CheatBreaker3
-- [ABGoNX (ABGo Switch & PC Port](https://github.com/WarriorCrystal/ABGoNX) 
+- [ABGoNX (ABGo! Switch & PC Port)](https://github.com/WarriorCrystal/ABGoNX) 
 - [Inviz3Dmals (Invizimals (2009) N3DS Port)](https://github.com/WarriorCrystal/Inviz3Dmals)
 
 **Things I've made (that are public):**
