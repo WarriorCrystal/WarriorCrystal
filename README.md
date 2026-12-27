@@ -3,6 +3,7 @@
 
 **Currently Working on:**
 - CheatBreaker3
+- [InvizimalsTLKNX (Invizimals TLK Switch & PC Port)](https://github.com/WarriorCrystal/InvizimalsTLKNX)
 - [ABGoNX (ABGo! Switch & PC Port)](https://github.com/WarriorCrystal/ABGoNX)
 - [Bounce3DTales (Bounce Tales Android & N3DS Port)](https://github.com/WarriorCrystal/Bounce3DTales)
 - [Inviz3Dmals (Invizimals (2009) N3DS Port)](https://github.com/WarriorCrystal/Inviz3Dmals)
