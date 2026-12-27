@@ -6,6 +6,7 @@
 - [ABGoNX (ABGo! Switch & PC Port)](https://github.com/WarriorCrystal/ABGoNX)
 - [Bounce3DTales (Bounce Tales Android & N3DS Port)](https://github.com/WarriorCrystal/Bounce3DTales)
 - [Inviz3Dmals (Invizimals (2009) N3DS Port)](https://github.com/WarriorCrystal/Inviz3Dmals)
+- [TomAndJerry3DAntics (T&JFranticAntics N3DS Port)](https://github.com/WarriorCrystal/TomAndJerry3DAntics)
 
 **Things I've made (that are public):**
 - [WarriorHub (Roblox ScriptHub)](https://github.com/WarriorCrystal/WarriorHub/)
